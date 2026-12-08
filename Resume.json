@@ -1,0 +1,315 @@
+{
+  "language": "en",
+  "name": "Filipe de Leonel Batista",
+  "title": "Senior Full Stack Developer",
+  "focus": "AI, React.js, TypeScript, Node.js/NestJS",
+  "contact": {
+    "email": "filipe.x2016@gmail.com",
+    "linkedin": "linkedin.com/in/filipeleonelbatista",
+    "github": "github.com/filipeleonelbatista",
+    "whatsapp": "+55 (51) 99273-6445"
+  },
+  "summary": "Senior Full Stack Developer focused on integrating AI into mission-critical financial products. Experienced with React.js, Next.js, TypeScript, NestJS, and React Native, working on global platforms across 14 countries with complex integrations, automated testing, and CI/CD. Practitioner of Spec-Driven Development and AI agent orchestration with guardrails. Advanced English (B2).",
+  "skills": [
+    "Context Engineering",
+    "AI Code Review & Guardrails",
+    "Spec-Driven Development (SDD)",
+    "BMAD",
+    "React.js",
+    "Next.js",
+    "React Native",
+    "TypeScript",
+    "Jest",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "Socket.IO",
+    "Tailwind CSS",
+    "shadcn/ui",
+    "MUI",
+    "Styled Components",
+    "MySQL",
+    "Firebase",
+    "Artificial Intelligence",
+    "Python",
+    "Redux",
+    "Context API",
+    "React Router",
+    "React Query",
+    "Clean Code",
+    "SOLID",
+    "Clean Architecture"
+  ],
+  "experience": [
+    {
+      "role": "Senior Full Stack Developer",
+      "company": "CI&T",
+      "location": "Brazil (Remote)",
+      "period": "Aug 2025 – Sep 2026",
+      "description": [
+        "Worked on the development of a global B2B payments and financial services platform responsible for billions of dollars in transactions for retailers in more than 14 countries. Joined a product squad within one of the world's largest consumer goods multinationals (AB InBev), working across frontend, backend, and infrastructure. Adopted an SDD (Spec-Driven Development) workflow with BMAD and coding agents (Claude Code, OpenAI Codex, Cursor) to maintain quality and predictability in a mission-critical financial product.",
+        "On the frontend, developed the payments WebView, a React.js + TypeScript application embedded in a mobile app, supporting credit card, PIX, digital wallets, bank transfers, and cash payments across multiple countries and providers (Stripe, Pagar.me, PIX, and others). On the backend, contributed to the NestJS BFF, which centralizes payment routing, anti-fraud logic, geolocation, Optimizely integration, and the abstraction of multiple providers behind a unified interface.",
+        "Also contributed to the evolution of the Finances Page (Next.js), which provides retailers with their transaction history, credit information, credit notes, and payment instructions. The product is used in markets including Brazil, Mexico, Argentina, Europe, North America, and Asia."
+      ],
+      "responsibilities": [
+        "Full-stack development with React.js, TypeScript, and NestJS for a product operating across 14 countries and multiple currencies.",
+        "Orchestrated AI agents using executable specifications, bounded context, and review guardrails, reducing rework during code reviews.",
+        "Migrated server-state management to TanStack Query (React Query), eliminating legacy Redux slices and reducing duplicate requests.",
+        "Investigated and resolved critical regressions in mobile payment flows, with test coverage and devbox evidence.",
+        "Implemented an IBGE proxy in the BFF with a 24-hour cache, replacing direct frontend calls and improving resilience.",
+        "Supported deployment infrastructure across development, staging, and production environments (SIT/UAT/PROD) in multiple regions; participated in code reviews and agile ceremonies with a global team."
+      ],
+      "technologies": [
+        "React.js",
+        "TypeScript",
+        "NestJS",
+        "Next.js",
+        "TanStack Query",
+        "Context API",
+        "Styled Components",
+        "REST APIs",
+        "Microfrontends",
+        "Jest",
+        "React Hook Form",
+        "Azure DevOps",
+        "SDD",
+        "BMAD",
+        "Claude Code",
+        "OpenAI Codex",
+        "Cursor",
+        "Context Engineering",
+        "AI Code Review & Guardrails"
+      ]
+    },
+    {
+      "role": "React.js Front-end Developer",
+      "company": "Recrutei – Candidate Ranking System (ATS)",
+      "location": "Brazil (Remote)",
+      "period": "Aug 2024 – Dec 2024",
+      "description": [
+        "Participated in the rollout of the Ultra feature, which incorporated AI-powered analysis to improve recruitment accuracy. Owned the end-to-end development of the Ultra job creation flow, as well as the intelligent candidate listing, displaying match scores based on alignment with the ideal candidate profile. This feature resulted in an approximately 12% increase in hiring accuracy, encouraged customers to migrate to AI plans, and contributed to approximately 18% conversion among new customers."
+      ],
+      "responsibilities": [
+        "Developed and maintained applications using React.js, Vue.js, Storybook, Styled Components, and Tailwind CSS.",
+        "Collaborated on design system and UI/UX initiatives to standardize the interface.",
+        "Documented processes and features using ClickUp, Bitbucket, and Figma."
+      ],
+      "technologies": [
+        "React.js",
+        "Storybook",
+        "Styled Components",
+        "Tailwind CSS",
+        "Vue.js"
+      ]
+    },
+    {
+      "role": "Front-end Developer (React.js / React Native)",
+      "company": "Stefanini",
+      "location": "Brazil (Remote)",
+      "period": "Sep 2022 – Jul 2024",
+      "description": [
+        "For a major global supermarket chain, worked on the creation and evolution of two products: a mobile benefits club app and a web application for managing orders in electronics stores. Developed interfaces that streamlined benefit redemption and statement review, optimizing performance for entry-level devices and improving the React Native experience. Also helped build a store experience integrating internal SAP and TOTVS systems through robust APIs, using React.js and TypeScript, and creating reports to support decision-making. The solutions reached approximately 4 million users, generated BRL 800,000 in sales during the benefits club launch, and increased store operational productivity by 20% through improved service workflows and management reporting."
+      ],
+      "responsibilities": [
+        "Mobile & Web Development: built and maintained screens in React Native (Redux, Formik, Yup, NativeBase, Paper UI) and React.js (Material UI, Redux), ensuring high performance and usability.",
+        "Backend Integrations: consumed and standardized C# / SQL Server APIs (Swagger) to communicate with SAP, TOTVS, and internal services.",
+        "Reporting & Analytics: generated customized Excel spreadsheets from API data to support management decision-making."
+      ],
+      "technologies": [
+        "React Native",
+        "React.js",
+        "TypeScript",
+        "Redux",
+        "Formik",
+        "Yup",
+        "NX",
+        "Material UI",
+        "NativeBase",
+        "Paper UI",
+        "C#",
+        "SQL Server",
+        "Swagger",
+        "Jira",
+        "Vite"
+      ]
+    },
+    {
+      "role": "Full Stack Developer",
+      "company": "Moben",
+      "location": "São Paulo, Brazil (Remote)",
+      "period": "Jul 2021 – Sep 2022",
+      "description": [
+        "Worked at a real estate startup where a lean team of five was responsible for serving approximately 1,000 customers. Developed and maintained both the user interface and application backend, with a focus on the rental contract generation workflow. This feature resulted in more than 300 signed contracts, streamlined communication with tenants through automated payment messages, and provided landlords with greater predictability and peace of mind."
+      ],
+      "responsibilities": [
+        "Built and maintained React.js applications integrated with Firebase, delivering a fast and responsive user experience.",
+        "Built services with Node.js and Express.js using TypeScript, including Cron Jobs for process automation, PDF generation, and payment slip delivery.",
+        "Developed and maintained payment system integrations with Pagar.me.",
+        "Integrated Take Blip to send WhatsApp messages, improving communication with tenants.",
+        "Refined and optimized email templates to make customer communications friendlier and more effective."
+      ],
+      "technologies": [
+        "React.js",
+        "Firebase",
+        "Node.js",
+        "Express.js",
+        "TypeScript",
+        "Pagar.me",
+        "Take Blip"
+      ]
+    },
+    {
+      "role": "Software Developer",
+      "company": "Salux Technology",
+      "location": "Brazil (On-site)",
+      "period": "Apr 2019 – Apr 2021",
+      "description": [
+        "Worked at a company specializing in hospital management solutions, contributing to the development, maintenance, and integration of the Salux System, widely used by public and private healthcare institutions. Worked with technologies such as C#, Oracle, and PowerBuilder, helping ensure the system's continuity and evolution, as well as providing technical support for customer service deployments."
+      ],
+      "responsibilities": [
+        "Developed C# APIs to integrate the Salux System with external platforms, increasing interoperability with hospital and government systems.",
+        "Maintained business rules directly in the Oracle database, ensuring data integrity and system performance.",
+        "Maintained and enhanced legacy system features using PowerBuilder 11.5.",
+        "Produced technical and functional documentation in Jira and Confluence, improving process organization and traceability.",
+        "Supported the configuration and deployment of Web Services in customer environments, assisting communication between internal and external systems."
+      ],
+      "technologies": [
+        "C#",
+        "PowerBuilder",
+        "Oracle",
+        "REST APIs",
+        "Jira",
+        "Confluence",
+        "Web Services"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Applied Science – Software Development",
+      "institution": "BYU-Idaho",
+      "period": "Jul 2024 – Jul 2027",
+      "description": "Program comprising three certificates — Web and Computer Programming, Web Development, and Software Development — with a strong emphasis on hands-on projects. The program covers the full software development lifecycle (planning, design, implementation, and testing), preparing students to work in multinational companies and technology startups.",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React.js",
+        "Vue.js",
+        "Angular",
+        "C#",
+        ".NET",
+        "SQL",
+        "NoSQL",
+        "Data Structures",
+        "Algorithms",
+        "REST APIs",
+        "Web Services"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Brazilian Portuguese",
+      "level": "Native"
+    },
+    {
+      "language": "English",
+      "level": "Advanced (B2)"
+    }
+  ],
+  "certifications": [
+    "Agentic Software Development – SDD & BMAD — CI&T (2026)",
+    "Model Context Protocol: Advanced Topics — Anthropic (2026)",
+    "Claude Code in Action — Anthropic (2026)",
+    "Building with the Claude API — Anthropic (2026)",
+    "Gen AI Basics — CI&T (2026)"
+  ],
+  "projects": [
+    {
+      "name": "Minhas Finanças — AI-Powered Personal Finance Management",
+      "url": "https://minhasfinancas.vercel.app/",
+      "period": "Jun 2026 – Sep 2026",
+      "description": "Developed a personal finance management application combining a React.js web app and a React Native mobile app, allowing users to record income and expenses, track net worth over time, and receive personalized AI-generated financial analyses. The mobile app was published on Google Play and has active users, while the web version provides a complete desktop management experience. The OpenAI API generates tailored reports and insights based on users' financial data, supporting short- and long-term decisions.",
+      "responsibilities": [
+        "Web development with React.js + TypeScript, featuring a responsive interface focused on usability.",
+        "Mobile development with React Native + Expo + TypeScript, published on Google Play.",
+        "Integrated the OpenAI API to generate personalized financial reports and AI-powered insights.",
+        "Modeled and managed income, expense, and category data, including tracking visualizations.",
+        "Styled the applications with Tailwind CSS and built reusable components across web and mobile."
+      ],
+      "technologies": [
+        "React.js",
+        "React Native",
+        "TypeScript",
+        "Expo",
+        "Tailwind CSS",
+        "OpenAI API",
+        "Generative AI",
+        "Personal Finance Management",
+        "Google Play"
+      ]
+    },
+    {
+      "name": "Resume AI CV — Tailor Your Resume to Any Job with AI",
+      "url": "https://resume-ai-cv.vercel.app/",
+      "period": "Apr 2025 – Jul 2025",
+      "description": "Developed an application that generates AI-tailored resumes, helping candidates navigate Applicant Tracking Systems (ATS) and stand out in recruitment processes. The tool guides users step by step, suggesting improvements based on the target job description, using generative AI (Gemini). It generates content from job descriptions and produces modern, responsive resumes optimized for automated screening systems and ready for printing or PDF export.",
+      "responsibilities": [
+        "Generated tailored content based on job descriptions using the Google Gemini AI SDK.",
+        "Developed with Next.js 15 (SSR and API Routes), TypeScript, Tailwind CSS, and shadcn/ui, focusing on performance and accessibility.",
+        "Implemented secure authentication with Firebase + NextAuth.",
+        "Implemented monetization with Stripe and Mercado Pago (subscriptions and PIX).",
+        "Added observability and error tracking with Sentry.",
+        "Optimized resumes for ATS parsing, ready for printing or PDF export.",
+        "Additional stack: Zustand, Radix UI, Framer Motion, ESLint, Zod/Yup."
+      ],
+      "technologies": [
+        "Next.js 15",
+        "TypeScript",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Firebase",
+        "NextAuth",
+        "Google Gemini AI SDK",
+        "Stripe",
+        "Mercado Pago",
+        "Sentry",
+        "Zustand",
+        "Radix UI",
+        "Framer Motion",
+        "ESLint",
+        "Zod/Yup",
+        "Generative AI",
+        "ATS Optimization"
+      ]
+    },
+    {
+      "name": "AtendIAZap – Bulk Messaging and AI-Powered Customer Support",
+      "url": "https://atendiazap.vercel.app/",
+      "period": "Jan 2025 – Apr 2025",
+      "description": "Developed a robust desktop solution for WhatsApp messaging automation, AI-powered customer support, and intelligent contact management, designed for small businesses without dedicated support teams. The tool supports bulk messaging with variables and attachments, personalized 24/7 AI support through Gemini using a knowledge base and custom instructions, as well as message templates and recurring contact lists imported from Excel. The workflow is designed to be simple, secure, and scalable, with pause/resume automation and configurable intervals to help reduce the risk of WhatsApp blocks. Monetization is handled through Mercado Pago subscriptions and license management.",
+      "responsibilities": [
+        "Bulk messaging via WhatsApp Web with support for variables and attachments, using configurable intervals intended to reduce blocking risk.",
+        "AI-powered customer support with Gemini, based on a knowledge base and customized instructions.",
+        "Integrated whatsapp-web.js for automation and Mercado Pago for subscriptions and license management.",
+        "Created message templates and recurring contact lists with Excel import.",
+        "Implemented automatic contact extraction from WhatsApp groups.",
+        "Built a modern, responsive, customizable interface using Electron, TypeScript, Vite, React.js, Tailwind CSS, and shadcn/ui."
+      ],
+      "technologies": [
+        "Electron",
+        "TypeScript",
+        "Vite",
+        "React.js",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "whatsapp-web.js",
+        "Gemini (Generative AI)",
+        "Mercado Pago",
+        "WhatsApp Automation",
+        "License Management"
+      ]
+    }
+  ]
+}
